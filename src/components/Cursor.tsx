@@ -18,6 +18,10 @@ export default function Cursor() {
     let raf = 0
 
     const onMove = (event: PointerEvent) => {
+      if (!dot.classList.contains('is-live')) {
+        dot.classList.add('is-live')
+        ring.classList.add('is-live')
+      }
       mx = event.clientX
       my = event.clientY
       dot.style.transform = `translate3d(${mx}px, ${my}px, 0) translate(-50%, -50%)`

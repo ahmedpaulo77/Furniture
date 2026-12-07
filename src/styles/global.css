@@ -1942,3 +1942,16 @@ svg {
   color: var(--ink-3);
   max-width: 46ch;
 }
+
+/* مؤشر مخصص: مخفي لحد أول حركة ماوس */
+.cursor-dot,
+.cursor-ring {
+  opacity: 0;
+  transition: opacity 0.3s ease, width 0.25s var(--ease), height 0.25s var(--ease),
+    border-color 0.25s ease, background 0.25s ease;
+}
+
+.cursor-dot.is-live,
+.cursor-ring.is-live {
+  opacity: 1;
+}
